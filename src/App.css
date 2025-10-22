@@ -1,10 +1,8 @@
 @import "tailwindcss";
 @theme {
-  --breakpoint-*: initial;    //Reset all defaults 
+  --breakpoint-*: initial;
   --breakpoint-mobile: 24.375rem;
   --breakpoint-tablet: 48rem;
   --breakpoint-laptop: 80rem;
   --breakpoint-pc: 120rem;
 }
-
-
