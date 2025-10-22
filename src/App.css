@@ -1,20 +1,10 @@
-/* @import "tailwindcss";
+@import "tailwindcss";
 @theme {
   --breakpoint-*: initial;    //Reset all defaults 
   --breakpoint-mobile: 24.375rem;
   --breakpoint-tablet: 48rem;
   --breakpoint-laptop: 80rem;
   --breakpoint-pc: 120rem;
-} */
-
-@import "tailwindcss";
-
-@theme {
-  --breakpoint-*: initial; /* reset defaults */
-
-  /* Define max-width (reverse) breakpoints */
-  --breakpoint-mobile: (max-width: 24.375rem);  /* < 390px */
-  --breakpoint-tablet: (max-width: 48rem);      /* < 768px */
-  --breakpoint-laptop: (max-width: 80rem);      /* < 1280px */
-  --breakpoint-pc: (max-width: 120rem);         /* < 1920px */
 }
+
+
