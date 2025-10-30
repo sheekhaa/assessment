@@ -26,10 +26,10 @@ const CommonDialog:React.FC<CommonDialogProps> = ({
     <Dialog open={open} onOpenChange={onOpenChange}> 
        {trigger && <DialogTrigger asChild>{trigger}</DialogTrigger>}      
 
-     <DialogContent className="flex flex-col justify-center items-center w-[600px] rounded-lg " >
+     <DialogContent className="  flex flex-col justify-start items-start w-[90vw] pc:max-w-[700px] laptop:max-w-[600px] p-[24px] rounded-lg max-tablet:max-w-[500px] max-mobile:w-[400px] max-mobile:p-[16px]  max-h-[90vh] overflow-y-auto " >
        {title && <DialogTitle className="mr-[auto] flex justify-start">{title}</DialogTitle>}
        {description && <DialogDescription className="mr-[auto] flex justify-start">{description}</DialogDescription>}
-       {content}   
+       <div className="w-full  max-h-[70vh] overflow-y-auto">{content}</div>   
        </DialogContent>
     </Dialog>
     </>

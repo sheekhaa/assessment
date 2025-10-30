@@ -6,8 +6,10 @@ interface CommonButtonProps {
   icon?: React.ReactNode;
   title?: string;
   className?: string;
+  type?: "submit" | "reset" | "button";
   onClick?:()=>void;  
   children?: React.ReactNode;
+  disabled?: boolean;
 }
 
 const CommonButton:React.FC<CommonButtonProps> = ({
@@ -15,14 +17,17 @@ const CommonButton:React.FC<CommonButtonProps> = ({
   icon,
   title,
   className,
+  type = "submit",
   onClick,
-  children
+  children,
+  disabled 
 })=>{
   return(
     <>
-    <Button color={color} onClick={onClick} className={className}>
+    <Button type={type} color={color} onClick={onClick} className={className} disabled={disabled}>
       {icon }
       {title}
+
       {children}
     </Button>
    

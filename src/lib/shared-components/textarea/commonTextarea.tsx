@@ -1,19 +1,25 @@
+import React, { forwardRef } from "react";
 import { Textarea } from "@/components/ui/textarea";
-import React from "react";
 
-interface CommonTextareaProps {
+interface CommonTextareaProps
+  extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {
   placeholder?: string;
-  value?: string
-  onChange?: (e: React.ChangeEvent<HTMLTextAreaElement>) => void;
   readonly?: boolean;
-
 }
 
-const CommonTextarea: React.FC<CommonTextareaProps> = ({placeholder, value, onChange, readonly})=>{
-  return(
-    <>
-    <Textarea className=" w-[336px] h-[40px] border border-gray-400 rounded-lg bg-white px-3" placeholder={placeholder} value={value} onChange={onChange} readOnly={readonly}></Textarea>
-    </>
-  )
-} 
+const CommonTextarea = forwardRef<HTMLTextAreaElement, CommonTextareaProps>(
+  ({ placeholder, readonly, className, ...rest }, ref) => {
+    return (
+      <Textarea
+        ref={ref} // lets RHF control it
+        placeholder={placeholder}
+        readOnly={readonly}
+        {...rest} //  passes onChange, name, value, etc. from register()
+        className={`w-[336px] h-[80px] border border-gray-400 rounded-lg bg-white px-3 py-2 outline-none resize-none ${className || ""}`}
+      />
+    );
+  }
+);
+
+CommonTextarea.displayName = "CommonTextarea";
 export default CommonTextarea;

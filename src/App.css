@@ -1,10 +1,19 @@
 @import "tailwindcss";
 @theme {
-  --breakpoint-*: initial;    //Reset all defaults 
-  --breakpoint-mobile: 24.375rem;
-  --breakpoint-tablet: 48rem;
-  --breakpoint-laptop: 80rem;
-  --breakpoint-pc: 120rem;
+   --breakpoint-*: initial;    /*Reset all defaults  */
+  --breakpoint-mobile: 24.345rem;  /* ≈ 390px sm */
+  --breakpoint-tablet: 48rem;  /* ≈ 768px md */
+  --breakpoint-laptop: 80rem;  /* ≈ 1280px xl */
+  --breakpoint-pc: 120rem;  /* ≈ 1920px 2xl */
 }
+
+/* @theme {
+  --breakpoint-*: initial;  
+  --breakpoint-mobile: (max-width: 24.375rem);  
+  --breakpoint-tablet: (max-width: 48rem);      
+  --breakpoint-laptop: (max-width: 80rem);      
+  --breakpoint-pc: (max-width: 120rem);         
+}
+/*
 
 
